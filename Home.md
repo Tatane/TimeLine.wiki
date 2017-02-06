@@ -1,3 +1,3 @@
 Welcome to the TimeLine wiki!
 
-[[Classes|Clas]]
+[[Classes|Classes]]
