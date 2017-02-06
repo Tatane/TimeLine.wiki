@@ -1,4 +1,4 @@
-class Event
+### Members
 
 start : DateTime 
 end : DateTime
