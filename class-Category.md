@@ -1,6 +1,4 @@
-class Category
+## Members
 
-***
-
-id : unsigned int
+id : unsigned int  
 title : string
