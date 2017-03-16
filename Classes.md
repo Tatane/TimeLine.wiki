@@ -1,3 +1,2 @@
-[[class Event|class Event]]
-
+[[class Fact]]
 [[class Category|class Category]]
